@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="ola">Ola</p>
+    <p id="mundo" >mundo</p>
+    <p id="!">!</p>
+    <button onclick="mostra()">Clique</button>
+    <script>
+        function mostra() {
+            var elementos = [document.getElementById("ola").innerHTML, 
+            document.getElementById("mundo").innerHTML, 
+            document.getElementById("!").innerHTML]
+
+            console.log(elementos)
+        }
+    </script>
+</body>
+</html>

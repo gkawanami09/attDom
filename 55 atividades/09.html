@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <li><p id="p">O que voce colocar no input, aparecerá aqui!</p></li>
+        <li><p>faiwkndma</p></li>
+        <li><p>kfnawujad</p></li>
+        
+    </ul>
+    <input id="in" type="text">
+    <button onclick="mostra()">Clique Aqui</button>
+
+    <script>
+        function mostra(params) {
+            var on = document.getElementById("in").value
+            document.getElementById("p").innerHTML = on
+        }
+    </script>
+</body>
+</html>

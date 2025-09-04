@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="input" onfocus="mostra()" onblur="vorta()">
+
+    <script>
+        function mostra() {
+            document.getElementById("input").style.backgroundColor="yellow"
+        }
+        function vorta() {
+            document.getElementById("input").style.backgroundColor="white"
+            document.getElementById("input").value="tenho TDAH. perdi o foco nessa prr"
+        }
+    </script>
+</body>
+</html>

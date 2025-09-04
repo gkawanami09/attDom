@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel Simples</title>
+    <style>
+        img {
+            display: block;
+            margin: 20px auto;
+            width: 300px;
+            height: 200px;
+        }
+        button {
+            display: block;
+            margin: 10px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <img id="imagem" src="https://p2.trrsf.com/image/fget/cf/1548/0/images.terra.com/2022/07/15/1022644453-1657836252493.jpg" alt="proposital para mostrar erro">
+    <button onclick="proximaImagem()">Próximo</button>
+
+    <script>
+        const imagens = [
+            "https://images2.memedroid.com/images/UPLOADED41/5313f8d34ee82.jpeg",
+            "https://alguma.imagem.aqui/2.jpg",
+            "https://alguma.imagem.deCalopsitai/3.jpg"
+        ];
+        let indiceAtual = 0;
+
+        function proximaImagem() {
+            indiceAtual = (indiceAtual + 1) % imagens.length;
+            document.getElementById("imagem").src = imagens[indiceAtual];
+        }
+    </script>
+</body>
+</html>

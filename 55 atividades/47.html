@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagem Dinâmica</title>
+</head>
+<body>
+    <img id="imagem" src="https://p2.trrsf.com/image/fget/cf/1548/0/images.terra.com/2022/07/15/1022644453-1657836252493.jpg" alt="Imagem 1" style="width: 300px; height: 200px;">
+    <br>
+    <button onclick="trocarImagem()">Trocar Imagem</button>
+
+    <script>
+        let imagemAtual = 1;
+
+        function trocarImagem() {
+            const img = document.getElementById("imagem");
+            if (imagemAtual === 1) {
+                img.src = "https://images2.memedroid.com/images/UPLOADED41/5313f8d34ee82.jpeg";
+                imagemAtual = 2;
+            } else {
+                img.src = "https://p2.trrsf.com/image/fget/cf/1548/0/images.terra.com/2022/07/15/1022644453-1657836252493.jpg";
+                imagemAtual = 1;
+            }
+        }
+    </script>
+</body>
+</html>

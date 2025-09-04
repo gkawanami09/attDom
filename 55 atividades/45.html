@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>good</title>
+</head>
+<body>
+    <h2>Curtidas: <span id="contador">0</span></h2>
+    <button onclick="adicionarCurtida()">Curtir</button>
+
+    <script>
+        let curtidas = 0;
+
+        function adicionarCurtida() {
+            curtidas++;
+            document.getElementById("contador").innerText = curtidas;
+        }
+    </script>
+</body>
+</html>

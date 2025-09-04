@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p"></p>
+    <input id="text" type="text">
+    <button onclick="mostra()">Clique Aqui</button>
+
+    <script>
+        function mostra() {
+            var guarda = document.getElementById("text").value
+            document.getElementById("p").innerHTML = guarda
+        }
+    </script>
+</body>
+</html>

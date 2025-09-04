@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p">A data atual é:</p>
+    <button onclick="mostra()">Clique Aqui!</button>
+
+    <script>
+        function mostra() {
+            var d = new Date()
+            document.getElementById("p").innerHTML = d.getDate() + "/" + d.getMonth() + "/" + d.getFullYear()
+            
+        }
+    </script>
+</body>
+</html>

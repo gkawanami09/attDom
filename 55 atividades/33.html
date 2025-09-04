@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <ul id="lista">
+        <li>bananao</li>
+        <li>bacaxi</li>
+        <li>igor</li>
+    </ul>
+    <button onclick="remove()">Remover Último Item</button>
+
+    <script>
+        function remove() {
+            var ul = document.getElementById("lista");
+            var ultimoItem = ul.lastElementChild; // Seleciona o último item da lista
+            if (ultimoItem) {
+                ul.removeChild(ultimoItem); // Remove o último item, se existir
+            } else {
+                alert("ja cabo pô!");
+            }
+        }
+    </script>
+</body>
+</html>
